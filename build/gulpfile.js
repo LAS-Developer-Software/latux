@@ -41,3 +41,17 @@ process.on('unhandledRejection', (reason, p) => {
 // Load all the gulpfiles only if running tasks other than the editor tasks
 require('glob').sync('gulpfile.*.js', { cwd: __dirname })
 	.forEach(f => require(`./${f}`));
+const { exec } = require("child_process");
+
+
+gulp.task("latux-inno-setup", function (cb) {
+	const inno = `"C:\\Program Files (x86)\\Inno Setup 6\\ISCC.exe"`;
+	const script = `"C:\\Users\\joban\\vscode\\installer\\LatuxInstaller.iss"`;
+
+	exec(`${inno} ${script}`, (err, stdout, stderr) => {
+		console.log(stdout);
+		console.error(stderr);
+		cb(err);
+	});
+});
+

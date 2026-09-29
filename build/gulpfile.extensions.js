@@ -37,6 +37,8 @@ const compilations = [
 	'markdown-language-features/tsconfig.json',
 	'markdown-math/tsconfig.json',
 	'latex/tsconfig.json',
+	'latex-green/tsconfig.json'
+
 
 ];
 const getBaseUrl = out => `https://ticino.blob.core.windows.net/sourcemaps/${commit}/${out}`;
@@ -191,7 +193,7 @@ const cleanExtensionsBuildTask = task.define('clean-extensions-build', util.rimr
 const compileExtensionsBuildTask = task.define('compile-extensions-build', task.series(
 	cleanExtensionsBuildTask,
 	task.define('bundle-extensions-build', () => ext.packageLocalExtensionsStream(false).pipe(gulp.dest('.build'))),
-	task.define('bundle-marketplace-extensions-build', () => ext.packageMarketplaceExtensionsStream(false).pipe(gulp.dest('.build'))),
+	task.define('bundle-marketplace-extensions-build', done => done()),
 ));
 
 gulp.task(compileExtensionsBuildTask);

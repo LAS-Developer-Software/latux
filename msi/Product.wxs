@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?define var.SourceDir="C:\Users\joban\VSCode-win32-x64"?>
+<Wix xmlns="http://schemas.microsoft.com/wix/2006/wi">
+
+
+  <Product
+    Id="*"
+    Name="Latux Studio"
+    Language="1033"
+    Version="1.0.0"
+    Manufacturer="Latux"
+    UpgradeCode="A1B2C3D4-E5F6-47A8-9B10-11C12D13E14F">
+
+    <Package InstallerVersion="500" Compressed="yes" InstallScope="perMachine" />
+    <MediaTemplate />
+
+    <Feature Id="MainFeature" Title="Latux Studio" Level="1">
+      <ComponentGroupRef Id="LatuxFiles" />
+    </Feature>
+
+    <Fragment>
+    <DirectoryRef Id="ProgramMenuFolder">
+      <Directory Id="ProgramMenuDir" Name="Latux Studio" />
+    </DirectoryRef>
+
+    <DirectoryRef Id="DesktopFolder" />
+
+    <Component Id="LatuxShortcuts" Guid="{11111111-2222-3333-4444-555555555555}">
+      <Shortcut Id="LatuxStartMenuShortcut"
+                Name="Latux Studio"
+                Directory="ProgramMenuDir"
+                Target="[INSTALLFOLDER]Latux - Latex code Editor.exe"
+                WorkingDirectory="INSTALLFOLDER" />
+
+      <Shortcut Id="LatuxDesktopShortcut"
+                Name="Latux Studio"
+                Directory="DesktopFolder"
+                Target="[INSTALLFOLDER]Latux - Latex code Editor.exe"
+                WorkingDirectory="INSTALLFOLDER" />
+
+      <RegistryValue Root="HKCU"
+                     Key="Software\LatuxStudio"
+                     Name="installed"
+                     Type="integer"
+                     Value="1"
+                     KeyPath="yes" />
+    </Component>
+
+    <Component Id="LatuxTaskbarPin" Guid="{66666666-7777-8888-9999-AAAAAAAAAAAA}">
+      <RegistryValue Root="HKCU"
+                     Key="Software\Microsoft\Windows\CurrentVersion\Explorer\Taskband"
+                     Name="FavoritesResolve"
+                     Type="string"
+                     Value="[INSTALLFOLDER]Latux - Latex code Editor.exe" />
+    </Component>
+
+    <Icon Id="LatuxIcon" SourceFile="C:\Users\joban\VSCode-win32-x64\Latux.ico" />
+  </Fragment>
+</Product>
+
+  <Fragment>
+    <Directory Id="TARGETDIR" Name="SourceDir">
+      <Directory Id="ProgramFilesFolder">
+        <Directory Id="INSTALLFOLDER" Name="Latux Studio" />
+      </Directory>
+    </Directory>
+  </Fragment>
+</Wix>
+

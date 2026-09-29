@@ -29,9 +29,9 @@
   "webviewContentExternalBaseUrlTemplate": "https://{{uuid}}.vscode-webview.net/insider/c42793d0357ff9c6589cce79a847177fd42852ee/out/vs/workbench/contrib/webview/browser/pre/",
 
   "extensionGallery": {
-    "serviceUrl": "",
-    "itemUrl": "",
-    "cacheUrl": ""
+  "serviceUrl": "https://open-vsx.org/api",
+  "itemUrl": "https://open-vsx.org/extension",
+  "cacheUrl": "https://open-vsx.org/cache"
   },
 
   "extensionAllowedProposedApi": [
@@ -48,4 +48,5 @@
   "settingsDefaults": {
     "workbench.colorTheme": "latex-green"
   }
+
 }
