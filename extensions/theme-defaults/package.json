@@ -42,6 +42,36 @@
         "label": "%hcColorThemeLabel%",
         "uiTheme": "hc-black",
         "path": "./themes/hc_black.json"
+      },
+      {
+        "id": "Morning Light",
+        "label": "%morningLightColorThemeLabel%",
+        "uiTheme": "vs",
+        "path": "./themes/morning-light-color-theme.json"
+      },
+      {
+        "id": "Deep Forest",
+        "label": "%deepForestColorThemeLabel%",
+        "uiTheme": "vs-dark",
+        "path": "./themes/deep-forest-color-theme.json"
+      },
+      {
+        "id": "Sunset Studio",
+        "label": "%sunsetStudioColorThemeLabel%",
+        "uiTheme": "vs-dark",
+        "path": "./themes/sunset-studio-color-theme.json"
+      },
+      {
+        "id": "Emerald Night",
+        "label": "%emeraldNightColorThemeLabel%",
+        "uiTheme": "vs-dark",
+        "path": "./themes/emerald-night-color-theme.json"
+      },
+      {
+        "id": "Latux Neon Dark",
+        "label": "%latuxNeonDarkColorThemeLabel%",
+        "uiTheme": "vs-dark",
+        "path": "./themes/latux-neon-dark-color-theme.json"
       }
     ],
     "iconThemes": [

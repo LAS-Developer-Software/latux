@@ -6,5 +6,10 @@
 	"darkColorThemeLabel": "Dark (Visual Studio)",
 	"lightColorThemeLabel": "Light (Visual Studio)",
 	"hcColorThemeLabel": "High Contrast",
+	"morningLightColorThemeLabel": "Morning Light",
+	"deepForestColorThemeLabel": "Deep Forest",
+	"sunsetStudioColorThemeLabel": "Sunset Studio",
+	"emeraldNightColorThemeLabel": "Emerald Night",
+	"latuxNeonDarkColorThemeLabel": "Latux Neon Dark",
 	"minimalIconThemeLabel": "Minimal (Visual Studio Code)"
 }

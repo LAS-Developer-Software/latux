@@ -16,7 +16,7 @@
         "id": "latex-green",
         "label": "Latux Theme",
         "uiTheme": "vs-dark",
-        "path": "./themes/latux-color-theme.json"
+        "path": "./themes/theme_green.json"
       }
     ]
   }

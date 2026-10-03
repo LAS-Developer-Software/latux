@@ -1,0 +1,92 @@
+{
+	"$schema": "vscode://schemas/color-theme",
+	"name": "Latux Neon Dark",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#0A0A0A",
+		"editor.foreground": "#D0FFD0",
+		"editorCursor.foreground": "#00FF66",
+		"editor.lineHighlightBackground": "#111111",
+		"editor.selectionBackground": "#003300",
+		"editor.inactiveSelectionBackground": "#002200",
+		"editorLineNumber.foreground": "#444444",
+		"editorLineNumber.activeForeground": "#00FF66",
+		"activityBar.background": "#0D0D0D",
+		"activityBar.foreground": "#00FF66",
+		"activityBar.activeBorder": "#00FF66",
+		"activityBarBadge.background": "#00FF66",
+		"activityBarBadge.foreground": "#000000",
+		"sideBar.background": "#0C0C0C",
+		"sideBar.foreground": "#CCCCCC",
+		"sideBarTitle.foreground": "#00FF66",
+		"statusBar.background": "#0D0D0D",
+		"statusBar.foreground": "#00FF66",
+		"statusBar.border": "#00FF66",
+		"tab.activeBackground": "#111111",
+		"tab.activeForeground": "#00FF66",
+		"tab.inactiveBackground": "#0A0A0A",
+		"tab.inactiveForeground": "#888888",
+		"tab.border": "#00FF66",
+		"titleBar.activeBackground": "#0D0D0D",
+		"titleBar.activeForeground": "#00FF66",
+		"panel.background": "#0C0C0C",
+		"panel.border": "#00FF66",
+		"terminal.background": "#000000",
+		"terminal.foreground": "#D0FFD0",
+		"terminalCursor.foreground": "#00FF66",
+		"terminal.ansiGreen": "#00FF66",
+		"terminal.ansiBrightGreen": "#00FF99"
+	},
+	"tokenColors": [
+		{
+			"scope": "comment",
+			"settings": {
+				"foreground": "#008800",
+				"fontStyle": "italic"
+			}
+		},
+		{
+			"scope": "keyword",
+			"settings": {
+				"foreground": "#00FF66",
+				"fontStyle": "bold"
+			}
+		},
+		{
+			"scope": "string",
+			"settings": {
+				"foreground": "#33FF99"
+			}
+		},
+		{
+			"scope": "variable",
+			"settings": {
+				"foreground": "#99FFCC"
+			}
+		},
+		{
+			"scope": "function",
+			"settings": {
+				"foreground": "#00FFAA"
+			}
+		},
+		{
+			"scope": "constant",
+			"settings": {
+				"foreground": "#00CC88"
+			}
+		},
+		{
+			"scope": "number",
+			"settings": {
+				"foreground": "#00FFCC"
+			}
+		},
+		{
+			"scope": "type",
+			"settings": {
+				"foreground": "#00FF99"
+			}
+		}
+	]
+}
