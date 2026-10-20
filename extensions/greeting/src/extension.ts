@@ -2,20 +2,6 @@ import * as vscode from 'vscode';
 
 const CONFIG_KEY = 'greeting.userName';
 
-function getGreetingByTime(): string {
-	const hour = new Date().getHours();
-
-	if (hour >= 6 && hour < 11) {
-		return '🌄 Guten Morgen';
-	} else if (hour >= 11 && hour < 17) {
-		return '☀️ Guten Tag';
-	} else if (hour >= 17 && hour < 22) {
-		return '🌆 Guten Abend';
-	} else {
-		return '🌙 Gute Nacht';
-	}
-}
-
 async function getUserName(): Promise<string | undefined> {
 	const config = vscode.workspace.getConfiguration();
 	return config.get<string>(CONFIG_KEY);
@@ -28,6 +14,7 @@ async function setUserName(name: string): Promise<void> {
 
 async function showWelcomeMessage(): Promise<void> {
 	let userName = await getUserName();
+	const returningUser = Boolean(userName);
 
 	if (!userName) {
 		// First time: ask for name
@@ -37,23 +24,17 @@ async function showWelcomeMessage(): Promise<void> {
 			ignoreFocusOut: true,
 		});
 
-		if (inputName) {
-			userName = inputName.trim();
-			await setUserName(userName);
-		} else {
+		userName = inputName?.trim();
+		if (!userName) {
 			return; // User cancelled
 		}
+		await setUserName(userName);
 	}
 
-	// Show greeting with name
-	const greeting = getGreetingByTime();
-	const message = `${greeting}, ${userName}! 👋`;
-
+	const message = returningUser
+		? `Willkommen zurück, ${userName}! 👋`
+		: `Willkommen, ${userName}! 👋`;
 	vscode.window.showInformationMessage(message);
-
-	// Also show in output channel for persistence
-	const outputChannel = vscode.window.createOutputChannel('Greeting');
-	outputChannel.appendLine(`${new Date().toLocaleString()} - ${message}`);
 }
 
 async function changeUserName(): Promise<void> {
@@ -65,9 +46,10 @@ async function changeUserName(): Promise<void> {
 		ignoreFocusOut: true,
 	});
 
-	if (newName) {
-		await setUserName(newName.trim());
-		vscode.window.showInformationMessage(`👤 Name updated to: ${newName}`);
+	const trimmedName = newName?.trim();
+	if (trimmedName) {
+		await setUserName(trimmedName);
+		vscode.window.showInformationMessage(`Name aktualisiert: ${trimmedName}`);
 	}
 }
 

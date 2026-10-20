@@ -1,0 +1,43 @@
+{
+  "name": "latux-overleaf",
+  "displayName": "LAtux Overleaf",
+  "description": "Lokale Overleaf CE Integration für LAtux.",
+  "version": "0.0.1",
+  "publisher": "latux",
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "activationEvents": [
+    "onView:latuxOverleafView"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "latuxOverleaf",
+          "title": "Overleaf",
+          "icon": "media/overleaf.svg"
+        }
+      ]
+    },
+    "views": {
+      "latuxOverleaf": [
+        {
+          "id": "latuxOverleafView",
+          "name": "Overleaf CE"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "latux.openOverleaf",
+        "title": "Overleaf öffnen"
+      }
+    ]
+  },
+  "main": "./extension.js",
+  "dependencies": {
+    "@vscode/vsce": "^4.0.0",
+    "vsce": "^2.15.0"
+  }
+}

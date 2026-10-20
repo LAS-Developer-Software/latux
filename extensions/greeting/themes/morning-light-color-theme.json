@@ -1,0 +1,31 @@
+{
+	"name": "Morning Light",
+	"type": "light",
+	"colors": {
+		"editor.background": "#FFFDF7",
+		"editor.foreground": "#26382F",
+		"editorLineNumber.foreground": "#9AA99D",
+		"editorLineNumber.activeForeground": "#426A52",
+		"editor.selectionBackground": "#CDE7D180",
+		"sideBar.background": "#F1F5EB",
+		"sideBar.foreground": "#34483A",
+		"activityBar.background": "#E3EFE0",
+		"activityBar.foreground": "#315B3F",
+		"statusBar.background": "#426A52",
+		"statusBar.foreground": "#FFFFFF",
+		"titleBar.activeBackground": "#E3EFE0",
+		"titleBar.activeForeground": "#26382F",
+		"tab.activeBackground": "#FFFDF7",
+		"tab.inactiveBackground": "#E8EFE5",
+		"panel.background": "#F8FAF4",
+		"focusBorder": "#608B62"
+	},
+	"tokenColors": [
+		{ "scope": "comment", "settings": { "foreground": "#879487", "fontStyle": "italic" } },
+		{ "scope": ["keyword", "storage"], "settings": { "foreground": "#A34F43" } },
+		{ "scope": ["string", "punctuation.definition.string"], "settings": { "foreground": "#557B48" } },
+		{ "scope": ["constant.numeric", "constant.language"], "settings": { "foreground": "#99621E" } },
+		{ "scope": ["entity.name.function", "support.function"], "settings": { "foreground": "#356C82" } },
+		{ "scope": ["entity.name.type", "support.type"], "settings": { "foreground": "#74558C" } }
+	]
+}

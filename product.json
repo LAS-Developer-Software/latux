@@ -1,6 +1,6 @@
 {
-  "nameShort": "Latux - Latex code Editor",
-  "nameLong": "Latux - Latex code Editor",
+  "nameShort": "Latux - LaTex Code Editor",
+  "nameLong": "Latux - LaTex Code Editor",
   "applicationName": "latux",
   "dataFolderName": ".latux",
   "win32MutexName": "latux",
@@ -9,8 +9,8 @@
   "serverGreeting": [],
   "serverLicense": [],
   "serverLicensePrompt": "",
-  "win32DirName": "Microsoft Latux",
-  "win32NameVersion": "Microsoft Latux",
+  "win32DirName": "Latux",
+  "win32NameVersion": "Latux",
   "win32RegValueName": "Latux",
   "win32AppId": "{{E34003BB-9E10-4501-8C11-BE3FAA83F23F}",
   "win32x64AppId": "{{D77B7E06-80BA-4137-BCF4-654B95CCEBC5}",
@@ -18,7 +18,7 @@
   "win32UserAppId": "{{C6065F05-9603-4FC4-8101-B9781A25D88E}",
   "win32x64UserAppId": "{{CC6B787D-37A0-49E8-AE24-8559A032BE0C}",
   "win32arm64UserAppId": "{{3AEBF0C8-F733-4AD4-BADE-FDB816D53D7B}",
-  "win32AppUserModelId": "Microsoft.Latux",
+  "win32AppUserModelId": "Latux",
   "win32ShellNameShort": "C&ode - Latux",
   "darwinBundleIdentifier": "com.visualstudio.code.latux",
   "linuxIconName": "com.visualstudio.code.latux",
@@ -28,11 +28,14 @@
   "urlProtocol": "code-oss",
   "webviewContentExternalBaseUrlTemplate": "https://{{uuid}}.vscode-webview.net/insider/c42793d0357ff9c6589cce79a847177fd42852ee/out/vs/workbench/contrib/webview/browser/pre/",
 
-  "extensionGallery": {
-  "serviceUrl": "https://open-vsx.org/api",
-  "itemUrl": "https://open-vsx.org/extension",
-  "cacheUrl": "https://open-vsx.org/cache"
-  },
+"extensionsGallery": {
+    "serviceUrl": "https://open-vsx.org/vscode/gallery",
+    "itemUrl": "https://open-vsx.org/vscode/item",
+    "resourceUrlTemplate": "https://open-vsx.org{publisher}/{name}/{version}/extension/{path}",
+    "extensionUrlTemplate": "https://open-vsx.org{publisher}/{name}/{version}",
+    "cacheUrl": "https://open-vsx.org"
+},
+
 
   "extensionAllowedProposedApi": [
     "ms-vscode.vscode-js-profile-flame",

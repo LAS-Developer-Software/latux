@@ -1,0 +1,31 @@
+{
+	"name": "Deep Forest",
+	"type": "dark",
+	"colors": {
+		"editor.background": "#17211D",
+		"editor.foreground": "#DCE8DF",
+		"editorLineNumber.foreground": "#63776A",
+		"editorLineNumber.activeForeground": "#B2C9B8",
+		"editor.selectionBackground": "#42665380",
+		"sideBar.background": "#202D26",
+		"sideBar.foreground": "#D0DFD3",
+		"activityBar.background": "#26382E",
+		"activityBar.foreground": "#DCE8DF",
+		"statusBar.background": "#426653",
+		"statusBar.foreground": "#FFFFFF",
+		"titleBar.activeBackground": "#26382E",
+		"titleBar.activeForeground": "#DCE8DF",
+		"tab.activeBackground": "#17211D",
+		"tab.inactiveBackground": "#202D26",
+		"panel.background": "#1B2721",
+		"focusBorder": "#82B58D"
+	},
+	"tokenColors": [
+		{ "scope": "comment", "settings": { "foreground": "#82958A", "fontStyle": "italic" } },
+		{ "scope": ["keyword", "storage"], "settings": { "foreground": "#E5A06A" } },
+		{ "scope": ["string", "punctuation.definition.string"], "settings": { "foreground": "#A9CC84" } },
+		{ "scope": ["constant.numeric", "constant.language"], "settings": { "foreground": "#E4CC78" } },
+		{ "scope": ["entity.name.function", "support.function"], "settings": { "foreground": "#80C6C2" } },
+		{ "scope": ["entity.name.type", "support.type"], "settings": { "foreground": "#C1A5D8" } }
+	]
+}

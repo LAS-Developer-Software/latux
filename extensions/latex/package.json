@@ -1,0 +1,73 @@
+{
+  "name": "latex",
+  "displayName": "LaTeX Preview",
+  "description": "Compile the active LaTeX document and open a PDF preview.",
+  "version": "0.0.1",
+  "publisher": "vscode",
+  "license": "MIT",
+  "engines": {
+    "vscode": "^1.95.0"
+  },
+  "main": "./out/extension",
+  "activationEvents": [],
+  "extensionKind": [
+    "workspace"
+  ],
+  "capabilities": {
+    "untrustedWorkspaces": {
+      "supported": false
+    }
+  },
+  "contributes": {
+    "languages": [
+      {
+        "id": "latex",
+        "extensions": [
+          ".tex",
+          ".ltx",
+          ".latex"
+        ],
+        "aliases": [
+          "LaTeX",
+          "latex"
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "command": "latex.preview",
+        "title": "LaTeX: Preview Current File",
+        "category": "LaTeX"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "latex.preview",
+          "when": "resourceLangId == latex",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "LaTeX Preview",
+      "properties": {
+        "latex.latexmkPath": {
+          "type": "string",
+          "default": "latexmk",
+          "description": "Path to latexmk. Set the full executable path if it is not available on PATH."
+        },
+        "latex.pdflatexPath": {
+          "type": "string",
+          "default": "pdflatex",
+          "description": "Path to pdflatex. Set the full executable path if it is not available on PATH."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "gulp compile-extension:latex",
+    "watch": "gulp watch-extension:latex",
+    "vscode:prepublish": "npm run compile"
+  }
+}
